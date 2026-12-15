@@ -1,0 +1,19 @@
+[gd_scene load_steps=5 format=3 uid="uid://shaft3dslice"]
+
+[ext_resource type="Script" path="res://scripts/world/shaft_room_3d.gd" id="1_room"]
+[ext_resource type="Script" path="res://scripts/world/cellar_room_3d_player.gd" id="2_player"]
+[ext_resource type="Script" path="res://scripts/ui/hud.gd" id="3_hud"]
+[ext_resource type="Script" path="res://scripts/ui/pause_menu.gd" id="4_pause"]
+
+[node name="Shaft3D" type="Node3D"]
+script = ExtResource("1_room")
+
+[node name="Player" type="CharacterBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.8, -0.4, 0.55)
+script = ExtResource("2_player")
+
+[node name="HUD" type="CanvasLayer" parent="."]
+script = ExtResource("3_hud")
+
+[node name="Pause" type="CanvasLayer" parent="."]
+script = ExtResource("4_pause")

@@ -1,0 +1,14 @@
+.godot/
+.tools/
+*.translation
+export/
+build/
+*.exe
+*.pck
+*.zip
+.DS_Store
+Thumbs.db
+*.tmp
+# 含服务器登录信息的脚本与 Godot 安装包，不入库
+tools/download_godot_via_server.ps1
+tools/godot/
